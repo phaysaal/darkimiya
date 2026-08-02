@@ -1,2 +1,2 @@
 # darkimiya
-A Kimiya-AI powered RAW Developing and Image Editing Software
+A Kimiya-AI Powered RAW Developing and Image Editing Software
